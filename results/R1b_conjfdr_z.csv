@@ -1,0 +1,3 @@
+item,value,lo,hi,note
+"conjFDR leads: z_input/z_GC ratio, AF (median; range)",0.9999999999999998,0.9999999999999964,1.0000000000000027,38 of 38 leads; sign agreement 38/38
+"conjFDR leads: z_input/z_GC ratio, depression (median; range)",0.9999999999999964,0.9999999999999939,1.0000000000000009,sign agreement 38/38; constant ratio = sqrt(lambda_GC)

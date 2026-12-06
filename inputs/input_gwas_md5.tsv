@@ -1,0 +1,19 @@
+id	standardized_file	bytes	md5
+mdd2025	data/std/mdd2025.tsv.gz	123234404	3983145934efe184ad01aad0a3da066e
+ipsych_exclukb	data/std/ipsych_exclukb.tsv.gz	116334635	24b983a64226d126e65d5df9ac0f2cea
+finngen_dep	data/std/finngen_dep.tsv.gz	457363755	60f5c27cd65bdefba856db629b1c3b86
+howard	data/std/howard.tsv.gz	131325360	c1cd845e3422c642be3f18e6fa87e397
+yuan	data/std/yuan.tsv.gz	572601052	34a1b3017ad81b033db849dcf1f986f0
+ukbaf	data/std/ukbaf.tsv.gz	147862793	aa84063ee8acc4908a8cc3001b2a0dda
+cad_aragam	v2/std/cad_aragam.tsv.gz	530217087	d99ac0623dff0a624db6329c2b7fc53c
+cad_fg	stage2/std/cad_fg.tsv.gz	457007205	c5c07f954027fe6f42aaeb3dfe1df10b
+cad_nikpay	stage2/std/cad_nikpay.tsv.gz	188976884	a90e7f4b5e5ac0dbee5d7eadbe4e2a23
+hf_henry	v2/std/hf_henry.tsv.gz	200036912	0c5e73d277139f01ac2f7fcd7d7487d8
+hf_fg	stage2/std/hf_fg.tsv.gz	456403016	ea39ebdf5966355597a8308adc711a62
+htn_fg	v2/std/htn_fg.tsv.gz	520083884	bae294a69bd240b305c21dc1668adbca
+sbp	data/std/sbp.tsv.gz	110679422	61622d1be00c492a9c39a1357bfb1b14
+dbp	v2/std/dbp.tsv.gz	109710493	68e1ccca6ed05e91ffe0d952d6c35ae8
+hf_Shah2020_GCST009541.gz	b0f6f647ced43fe0d25875b7256bc00e	GWAS Catalog FTP (public)
+ischemicstroke_Mishra2022_GCST90104540.tsv.gz	1bfe4ae8a5042fb24cb0a562b05b0d2f	GWAS Catalog FTP (public)
+pvd_MVP_Verma2024_GCST90475996.tsv.gz	51aee1ad7c3978470d58756b6a183891	GWAS Catalog FTP (public)
+stroke_Mishra2022_GCST90104539.tsv.gz	a967878d8efd6014444452137b07b7cf	GWAS Catalog FTP (public)

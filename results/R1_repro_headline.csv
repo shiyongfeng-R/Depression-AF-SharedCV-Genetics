@@ -1,0 +1,8 @@
+item,value,lo,hi,note
+IVW OR MDD2025 -> Yuan AF,1.19772121438635,1.1261715835743,1.27381664420808,IVs 145
+Genomic SEM rg MDD2025 with common factor,0.327721291808215,0.291558717830491,0.363883865785939,refit from LDSC matrices (LDSC step not re-run)
+Genomic SEM rg MDD2025 with AF-specific,-0.0581474432096103,-0.0980624452916643,-0.0182324411275563,refit from LDSC matrices (LDSC step not re-run)
+"LAVA local rg MDD2025 x Yuan AF, locus 891 (5q31)",0.347218,0.188,0.51156,P=3.1e-05
+"HTN proportion mediated, MDD2025 -> UKB AF (FinnGen CAD)",0.180292540662665,,,product method point estimate
+"conjFDR lead loci: |z| agreement with input GWAS (max abs diff, depression)",12.3456013346675,,,38 of 38 lead SNPs found; conjFDR iterations not re-run
+"conjFDR lead loci: |z| agreement with input GWAS (max abs diff, AF)",12.3456013346675,,,before genomic control (conjFDR input was GC-corrected)

@@ -1,0 +1,54 @@
+                                                                     pool
+                                                                   <char>
+1: primary: present in Yuan AF, CAD (Nikpay), CAD (FinnGen), HF (FinnGen)
+2:                                   alternative: present in Yuan AF only
+           b         se            p   nIV   F_mean       OR      lci      uci
+       <num>      <num>        <num> <int>    <num>    <num>    <num>    <num>
+1: 0.1752470 0.03195303 4.145960e-08   145 41.93861 1.191540 1.119207 1.268549
+2: 0.1804208 0.03142697 9.414516e-09   145 42.19104 1.197721 1.126173 1.273815
+only primary: rs10114466 rs12232639 rs13303 rs4247258 rs4483247 
+only alternative: rs112535944 rs3758178 rs4980365 rs66824127 rs9964679 
+R version 4.5.0 (2025-04-11)
+Platform: x86_64-pc-linux-gnu
+Running under: Debian GNU/Linux 13 (trixie)
+
+Matrix products: default
+BLAS:   /usr/lib/x86_64-linux-gnu/blas/libblas.so.3.12.1 
+LAPACK: /usr/lib/x86_64-linux-gnu/lapack/liblapack.so.3.12.1;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Pacific/Apia
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] MendelianRandomization_0.10.0 data.table_1.17.0            
+
+loaded via a namespace (and not attached):
+ [1] gmp_0.7-5           plotly_4.12.1       generics_0.1.3     
+ [4] tidyr_1.3.1         robustbase_0.99-4-1 shape_1.4.6.1      
+ [7] lattice_0.22-7      digest_0.6.37       magrittr_2.0.3     
+[10] evaluate_1.0.3      grid_4.5.0          RColorBrewer_1.1-3 
+[13] iterators_1.0.14    fastmap_1.2.0       foreach_1.5.2      
+[16] jsonlite_1.9.1      Matrix_1.7-3        glmnet_4.1-8       
+[19] survival_3.8-3      httr_1.4.7          purrr_1.0.4        
+[22] viridisLite_0.4.2   scales_1.4.0        numDeriv_2016.8-1.1
+[25] codetools_0.2-20    cli_3.6.4           rlang_1.1.5        
+[28] splines_4.5.0       tools_4.5.0         SparseM_1.84-2     
+[31] MatrixModels_0.5-4  dplyr_1.1.4         ggplot2_4.0.5      
+[34] vctrs_0.6.5         R6_2.6.1            lifecycle_1.0.4    
+[37] arrangements_1.1.10 htmlwidgets_1.6.4   MASS_7.3-65        
+[40] pkgconfig_2.0.3     pillar_1.10.1       gtable_0.3.6       
+[43] Rcpp_1.0.14         glue_1.8.0          DEoptimR_1.1-3-1   
+[46] xfun_0.51           tibble_3.2.1        tidyselect_1.2.1   
+[49] knitr_1.50          dichromat_2.0-0.1   farver_2.1.2       
+[52] rjson_0.2.23        htmltools_0.5.8.1   rmarkdown_2.29     
+[55] compiler_4.5.0      quantreg_6.1        S7_0.2.0           
+[58] iterpc_0.4.2       
