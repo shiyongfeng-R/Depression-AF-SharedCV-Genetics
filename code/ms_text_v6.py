@@ -7,8 +7,11 @@ import pandas as pd, os, re
 _R6 = '/workspace/afdep_mr/manuscript_v6/analysis/'
 D1 = pd.read_csv(_R6 + 'res/D1_decomposition.csv').set_index('model')
 E3 = pd.read_csv(_R6 + 'e2e/E3_sem_compare.csv') if os.path.exists(_R6 + 'e2e/E3_sem_compare.csv') else None
-CODE_AVAIL = ("Analysis code, software versions and input checksums are available at https://github.com/shiyongfeng-R/Depression-AF-SharedCV-Genetics (MIT License); "
-              "a versioned snapshot of the repository will be archived at Zenodo, and its DOI added here, before submission.")
+CODE_AVAIL = ("Analysis code, software versions and input checksums are available at https://github.com/shiyongfeng-R/Depression-AF-SharedCV-Genetics (MIT License; submission version = commit d45b8dc7081c5bb0472a8f3a1a6492a82f6d8f32) and will be archived at Zenodo with a DOI upon acceptance.")
+
+ACK = ("We thank the HERMES (Heart Failure Molecular Epidemiology for Therapeutic Targets) Consortium for providing the heart-failure GWAS summary statistics used in this study (Henry et al.; GWAS Catalog GCST90728695).[@henry] "
+        "We thank the investigators and participants of the Psychiatric Genomics Consortium, iPSYCH, FinnGen, UK Biobank, CARDIoGRAMplusC4D, UKB-PPP, deCODE, Fenland, SCALLOP, GTEx and eQTLGen. "
+        "AI tools were used only for language polishing and figure organization. The authors reviewed, verified and edited all content and take full responsibility for the publication.")
 
 def rep(s, a, b, n=1):
     assert s.count(a) >= 1, ('missing', a[:80]); return s.replace(a, b)

@@ -41,9 +41,8 @@ def fmt_ref_nature(doi):
 
 def title_page(d, cite):
     para(d, T.TITLE, cite, align='c', bold=True, indent=False, size=14); para(d, '', indent=False)
-    para(d, 'Yihang Song<sup>1</sup>, Meijia Liu<sup>2</sup>, Xin Zheng<sup>1</sup>, Yongfeng Shi<sup>1</sup>* & HERMES Consortium†', indent=False)
+    para(d, 'Yihang Song<sup>1</sup>, Meijia Liu<sup>2</sup>, Xin Zheng<sup>1</sup> & Yongfeng Shi<sup>1</sup>*', indent=False)
     para(d, '<sup>1</sup>Department of Cardiology, the Second Hospital of Jilin University, Changchun, China. <sup>2</sup>Department of Ultrasound, the Second Hospital of Jilin University, Changchun, China.', indent=False)
-    para(d, '†HERMES (Heart Failure Molecular Epidemiology for Therapeutic Targets) Consortium; listed as a consortium author in accordance with the HERMES data-use terms for its shared heart failure summary statistics (Henry et al., <i>Nat. Genet.</i> <b>57</b>, 815–828 (2025); GWAS Catalog GCST90728695). A list of consortium members and their affiliations is given in the Supplementary Information of that primary publication (Supplementary Note 1). Members of the HERMES Consortium did not contribute to the conception, analysis or writing of this paper.', indent=False, size=10)
     para(d, '*e-mail: shiyf@jlu.edu.cn', indent=False)
     para(d, 'ORCID: Yongfeng Shi 0000-0002-0963-4443', indent=False)
     para(d, '', indent=False)

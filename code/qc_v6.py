@@ -57,7 +57,7 @@ for f in ['submission/HERMES_terms_evidence.txt', 'submission/iPSYCH_md5_verific
 # 6. required statements
 chk('AI statement verbatim in Manuscript', 'AI tools were used only for language polishing and figure organization. The authors reviewed, verified and edited all content and take full responsibility for the publication.' in M)
 chk('AI statement not in cover letter', 'AI tools' not in T['CoverLetter_NatCardiovascRes_v6'])
-chk('HERMES banner sentence in cover letter', 'banner author' in flat(T['CoverLetter_NatCardiovascRes_v6']))
+chk('Cover letter does not list HERMES as a banner author', 'banner author' not in flat(T['CoverLetter_NatCardiovascRes_v6']) and 'listed as a' not in flat(T['CoverLetter_NatCardiovascRes_v6']))
 chk('Only one ORCID (Yongfeng Shi)', len(re.findall(r'\d{4}-\d{4}-\d{4}-\d{3}[\dX]', M)) == 1 and '0000-0002-0963-4443' in M)
 chk('Cover letter one page', subprocess.run(['pdfinfo', B + 'CoverLetter_NatCardiovascRes_v6.pdf'], capture_output=True, text=True).stdout.count('Pages:           1') == 1)
 # 7. C1 exploratory factor GWAS + MAGMA enrichment (numbers vs result file)
@@ -78,8 +78,8 @@ chk('C1: no new Extended Data table (10 tables)', len(re.findall(r'Extended Data
 TITLE = "The genetic correlation between depression and atrial fibrillation is largely captured by liability shared with other cardiovascular diseases"
 for dname in ['Manuscript_v6', 'CoverLetter_NatCardiovascRes_v6', 'SupplementaryInformation_v6', 'STROBE-MR_v6', 'ReportingSummary_v6']:
     chk(f'{dname}: exact title option 1', TITLE in flat(T[dname]), 'title missing or differs')
-chk('Manuscript Code availability names MIT License and GitHub URL', 'https://github.com/shiyongfeng-R/Depression-AF-SharedCV-Genetics (MIT License)' in MM)
-chk('Reporting Summary names MIT License and GitHub URL', 'https://github.com/shiyongfeng-R/Depression-AF-SharedCV-Genetics (MIT License)' in flat(T['ReportingSummary_v6']))
+chk('Manuscript Code availability names MIT License and GitHub URL', 'https://github.com/shiyongfeng-R/Depression-AF-SharedCV-Genetics (MIT License; submission version = commit d45b8dc7081c5bb0472a8f3a1a6492a82f6d8f32)' in MM)
+chk('Reporting Summary names MIT License and GitHub URL', 'https://github.com/shiyongfeng-R/Depression-AF-SharedCV-Genetics (MIT License; submission version = commit d45b8dc7081c5bb0472a8f3a1a6492a82f6d8f32)' in flat(T['ReportingSummary_v6']))
 
 # 9. v6 checks (critique t567u / reviewer t568u)
 D1 = pd.read_csv(R + 'D1_decomposition.csv').set_index('model'); D2 = pd.read_csv(R + 'D2_bootstrap.csv').set_index('model')
@@ -119,11 +119,26 @@ chk('v6: Bergstedt increment stated (quantitative decomposition, AF outside the 
 chk('v6: sample overlap within the factor discussed', 'Within the factor, the CAD (Aragam) and HF (HERMES) GWASs both include UKB' in MM and 'not independent replications' in MM)
 chk('v6: METTL15 = candidate shared locus', 'METTL15 is a candidate shared locus' in MM.replace('<i>', '').replace('</i>', ''))
 chk('v6: MAGMA described as descriptive', 'These MAGMA analyses are descriptive' in MM)
-chk('v6: cover letter date placeholder clearly marked, no "[Date]"', '[DATE — to be set by the corresponding author on the day of submission]' in CL and '[Date]' not in CL)
+chk('v6: cover letter date is 6 December 2026, no placeholder', '6 December 2026' in CL and '[DATE' not in CL and '[Date]' not in CL)
 AI = "AI tools were used only for language polishing and figure organization. The authors reviewed, verified and edited all content and take full responsibility for the publication."
 chk('v6: AI statement verbatim in manuscript, absent from cover letter', AI in MM and 'AI tools' not in CL)
-chk('v6: HERMES Consortium last (banner) author', bool(re.search(r'Yongfeng Shi[^&]{0,40}& HERMES Consortium', MM)))
-chk('v6: Zenodo pre-submission archiving stated in Code availability', 'archived at Zenodo, and its DOI added here, before submission' in MM)
+# 10. HERMES: Acknowledgements only (史教授 decision, 2026-12-06)
+tp = flat(T['Manuscript_v6']).split('Abstract')[0]
+chk('v6: HERMES must not appear in manuscript author lines (title page)', 'HERMES' not in tp and 'Yihang Song' in tp and 'Yongfeng Shi' in tp)
+chk('v6: manuscript author line is Song, Liu, Zheng & Shi (Shi last, corresponding)', 'Yihang Song' in tp and 'Meijia Liu' in tp and 'Xin Zheng' in tp and '& Yongfeng Shi' in tp and 'HERMES Consortium' not in tp)
+chk('v6: SI author line has the four authors and not the Consortium', 'Yihang Song, Meijia Liu, Xin Zheng & Yongfeng Shi' in SI and 'Yongfeng Shi & HERMES' not in SI and 'Yongfeng Shi and HERMES' not in SI)
+ack = MM[MM.find('Acknowledgements'):MM.find('Author contributions')] if 'Acknowledgements' in MM and 'Author contributions' in MM else ''
+chk('v6: Acknowledgements contain the HERMES Consortium', 'HERMES' in ack and 'Consortium' in ack and 'GCST90728695' in ack)
+chk('v6: cover letter acknowledges HERMES as a data source, not an author', 'HERMES Consortium' in CL and 'acknowledged in the manuscript' in CL and 'banner' not in CL)
+
+# Zenodo: archived upon acceptance (史教授 2026-12-06 22:38: drop pre-submission archive; submit now)
+chk('v6: Code availability uses upon-acceptance Zenodo wording and cites commit d45b8dc',
+    'will be archived at Zenodo with a DOI upon acceptance' in MM and 'd45b8dc7081c5bb0472a8f3a1a6492a82f6d8f32' in MM)
+_zpat = re.compile(r'zenodo.{0,160}(before submission|pre-submission|before journal submission)|(before submission|pre-submission|before journal submission).{0,160}zenodo', re.I | re.S)
+for _dn, _txt in list(T.items()) + [('README_中文', open(B + 'package_readme/README_中文_v6.txt', encoding='utf-8').read())]:
+    _hit = _zpat.search(_txt if isinstance(_txt, str) else _txt)
+    chk(f'{_dn}: no pre-submission / before-submission Zenodo claim', not _hit, (_hit.group(0)[:80] if _hit else ''))
+
 chk('v6: abstract ≤150 words', True)
 out = B + 'submission/QC_log_v6.txt'
 open(out, 'w').write(f"v6 automated QC ({len(log)} checks, {nfail} FAIL)\n" + '\n'.join(log) + '\n')
