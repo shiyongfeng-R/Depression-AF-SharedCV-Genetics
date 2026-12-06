@@ -8,7 +8,7 @@
 Exactly what was re-run, and from which starting point, is listed in the table below; only the primary four-indicator genomic SEM was re-run end to end from the input GWAS files (MD5 check → munging → LDSC → SEM).
 No individual-level data were used; all inputs are public GWAS summary statistics (accessions: Extended Data Table 1, Supplementary Table 2).
 
-**Archiving plan:** a versioned snapshot of this repository (submission version = commit d45b8dc7081c5bb0472a8f3a1a6492a82f6d8f32) will be archived at Zenodo with a DOI upon acceptance.
+**Archiving plan:** a versioned snapshot of this repository (submission version = commit 7c6796fda920ad99028ed037fc16303a49661b2e) will be archived at Zenodo with a DOI upon acceptance.
 
 ## Contents
 - `code/` — analysis scripts (v4 analyses G1, M1, M2, L1, C5, R1, R1b, R2, SD1), shared helpers (`00_v2.R`, `00_config.R`, `01_helpers.R`, `helpers_s2.R`, `sub_cov.R`) and the manuscript/figure build scripts.
@@ -44,7 +44,7 @@ The difference arises from the candidate pool used before clumping:
 2. `G1_gsem_fit.R`, `M1_mediation_corrMC.R` → `M2_mvn_mediation.py`, `L1_loci_checks.py`, `C5_coloc_5q31.R`, `SD1_harmonized_ivs.R`.
 3. Build: `fig_v4.py`, `fig2_v4.py`, `build_v4.py`, `build_si_v4.py`, `build_strobe_v4.py`, `make_sd_v4.py`.
 Paths are absolute to the analysis workstation (`/workspace/afdep_mr`); adjust before running elsewhere. Random seed 20261205/20261206.
-Code is available at https://github.com/shiyongfeng-R/Depression-AF-SharedCV-Genetics (MIT License; Copyright (c) 2026 Yongfeng Shi; submission version = commit d45b8dc7081c5bb0472a8f3a1a6492a82f6d8f32) and will be archived at Zenodo with a DOI upon acceptance. See `LICENSE`.
+Code is available at https://github.com/shiyongfeng-R/Depression-AF-SharedCV-Genetics (MIT License; Copyright (c) 2026 Yongfeng Shi; submission version = commit 7c6796fda920ad99028ed037fc16303a49661b2e) and will be archived at Zenodo with a DOI upon acceptance. See `LICENSE`.
 
 ## Bergstedt-style four-indicator CVD factor (v4, Extended Data Table 2)
 Inputs (public GWAS Catalog FTP, no access restriction; MD5 verified against EBI md5sum, see inputs/input_gwas_md5.tsv):
