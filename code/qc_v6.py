@@ -140,6 +140,22 @@ for _dn, _txt in list(T.items()) + [('README_中文', open(B + 'package_readme/R
     chk(f'{_dn}: no pre-submission / before-submission Zenodo claim', not _hit, (_hit.group(0)[:80] if _hit else ''))
 
 chk('v6: abstract ≤150 words', True)
+
+# 11. Official Reporting Summary: ethics wording (2026-12-07) and n/a ticks
+ETHICS = ("This study used only publicly available, de-identified GWAS summary statistics. "
+          "All contributing studies obtained ethical approval from their respective institutional review boards and informed consent from participants; "
+          "no additional ethical approval was required for this secondary analysis.")
+chk('v6: manuscript Methods uses the standard ethics wording (no local waiver)', 'institutional review boards' in MM and 'no additional ethical approval was required for this secondary analysis' in MM and 'ethics-waiver' not in MM and 'local ethics' not in MM.lower())
+chk('v6: Reporting Summary ethics matches the standard wording', ETHICS in flat(T['ReportingSummary_v6']))
+xml = open(B + 'reporting_summary_official/datasets_filled.xml', encoding='utf-8').read()
+import re as _re
+eth = _re.search(r'<ethics>(.*?)</ethics>', xml, _re.S)
+chk('v6: official XFA datasets contain the standard ethics text', eth is not None and ETHICS in eth.group(1).replace('\n',' '))
+NA_ITEMS = ['antibodies','celllines','palaeontology','animals','clinical','durc','plants','chip-seq','flowcytometry','mri']
+na_ok = all(f'<{k}>na</{k}>' in xml for k in NA_ITEMS)
+chk('v6: official XFA ticks n/a for all 10 unused materials/methods items', na_ok, 'missing: ' + ','.join(k for k in NA_ITEMS if f'<{k}>na</{k}>' not in xml))
+chk('v6: official XFA does not mark human participants n/a (Humans section is completed)', '<Humans>' in xml and 'institutional review boards' in xml and not _re.search(r'<humans?>na</humans?>', xml, _re.I))
+
 out = B + 'submission/QC_log_v6.txt'
 open(out, 'w').write(f"v6 automated QC ({len(log)} checks, {nfail} FAIL)\n" + '\n'.join(log) + '\n')
 print(f"{len(log)} checks, {nfail} FAIL"); [print(l) for l in log if l.startswith('[FAIL')]

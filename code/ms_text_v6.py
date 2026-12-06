@@ -93,6 +93,7 @@ def METHODS():
         if isinstance(it, str):
             if it == V5._GSEM: it = _GSEM
             if it.startswith('The design is shown in Fig. 1.'):
+                it = it.replace('All analyses used published GWAS summary statistics; no individual-level data were used. Each contributing study obtained ethical approval and informed consent, and no additional approval was required for this secondary analysis of de-identified summary data.', 'This study used only publicly available, de-identified GWAS summary statistics; no individual-level data were used. All contributing studies obtained ethical approval from their respective institutional review boards and informed consent from participants; no additional ethical approval was required for this secondary analysis.')
                 it = rep(it, "all are reported as such.", "all are reported as such." + TIMELINE)
             if 'Headline estimates (main IVW estimate' in it:
                 a = it.index('Headline estimates (main IVW estimate'); b = it.index('not independent replication.', a) + len('not independent replication.')

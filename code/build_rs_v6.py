@@ -12,7 +12,7 @@ def H(t, l=1): d.add_heading(t, l)
 def Q(q, a): p = d.add_paragraph(); r = p.add_run(q + ' '); r.bold = True; p.add_run(a)
 d.add_heading('Reporting Summary — completed content for the official Nature Portfolio form (author confirmation required)', 0)
 d.add_paragraph(T.TITLE)
-d.add_paragraph('Corresponding author: Yongfeng Shi. Last updated by authors: 2026-12-06 (please confirm this date in the official form). The official fillable PDF has been filled from this content (reporting_summary_official/); please open it in Adobe Reader, check every field, and confirm the items marked as needing author judgement.')
+d.add_paragraph('Corresponding author: Yongfeng Shi. Last updated by authors: 2026-12-07. The official fillable PDF has been filled from this content (reporting_summary_official/); please open it in Adobe Reader, check every field, and confirm the items marked as needing author judgement.')
 H('Statistics')
 for q, a in [
  ('Exact sample size (n) for each group:', 'Confirmed — GWAS sample sizes (cases/controls or N) for every dataset are given in Extended Data Table 1 and Supplementary Table 2.'),
@@ -36,7 +36,7 @@ for q, a in [
  ('Reporting on race, ethnicity, or other socially relevant groupings:', 'Analyses used GWASs of predominantly European genetic ancestry as defined by the original studies; findings may not generalize to other ancestries.'),
  ('Population characteristics:', 'As described in the original GWAS publications (Extended Data Table 1).'),
  ('Recruitment:', 'No participants were recruited for this study; all analyses used publicly available GWAS summary statistics.'),
- ('Ethics oversight:', 'Original studies obtained ethical approval and informed consent; no additional approval was required for this secondary analysis of de-identified summary data. (Corresponding author: please confirm whether a local ethics-waiver statement is needed.)')]: Q(q, a)
+ ('Ethics oversight:', 'This study used only publicly available, de-identified GWAS summary statistics. All contributing studies obtained ethical approval from their respective institutional review boards and informed consent from participants; no additional ethical approval was required for this secondary analysis.')]: Q(q, a)
 H('Field-specific reporting: Life sciences')
 for q, a in [
  ('Sample size:', 'Determined by the available GWAS consortia; no sample-size calculation was performed. Power and minimum detectable effects are reported in Supplementary Table 5.'),
