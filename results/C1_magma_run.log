@@ -1,0 +1,10 @@
+SNPs 1122359 pcol Pval_Estimate se se_c Neff 761788
+GTEx genes mapped 18520 tissues 54
+genes 17855 Bonferroni genes 540
+cvd4 GTEx_tissue Artery_Coronary P=1.8e-05*; Artery_Aorta P=3.4e-05*; Uterus P=6.1e-04*; Artery_Tibial P=7.6e-04*; Heart_Atrial_Appendage P=8.2e-04*; Esophagus_Gastroesophageal_J... P=3.4e-03
+cvd4 HPA_celltype vascular_smooth_muscle_cells P=4.0e-12*; pericytes P=2.2e-09*; hepatic_stellate_cells P=8.0e-07*; smooth_muscle_cells P=1.0e-06*; cardiomyocytes P=1.6e-06*; fibroblasts P=3.1e-06*
+howard_depression GTEx_tissue Brain_Frontal_Cortex_BA9 P=4.6e-09*; Brain_Cortex P=9.9e-09*; Brain_Anterior_cingulate_cor... P=5.4e-08*; Brain_Amygdala P=4.1e-07*; Brain_Hypothalamus P=5.3e-07*; Brain_Nucleus_accumbens_basa... P=8.1e-07*
+howard_depression HPA_celltype brain_inhibitory_neurons P=2.3e-15*; brain_excitatory_neurons P=1.4e-13*; other_brain_neurons P=4.0e-13*; retinal_amacrine_cells P=2.3e-12*; oligodendrocyte_progenitor_c... P=3.2e-10*; oligodendrocytes P=7.3e-09*
+yuan_AF GTEx_tissue Heart_Atrial_Appendage P=3.9e-17*; Heart_Left_Ventricle P=1.5e-14*; Muscle_Skeletal P=5.3e-12*; Uterus P=5.8e-11*; Esophagus_Gastroesophageal_J... P=1.9e-10*; Esophagus_Muscularis P=2.1e-09*
+yuan_AF HPA_celltype cardiomyocytes P=8.6e-37*; myonuclei P=3.2e-18*; vascular_smooth_muscle_cells P=3.0e-17*; thymic_myoid_cells P=4.3e-13*; pericytes P=8.6e-13*; adipocytes P=1.0e-11*
+C1 MAGMA DONE

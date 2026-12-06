@@ -1,0 +1,13 @@
+.libPaths(c("/workspace/afdep_mr/Rlib", .libPaths()))
+suppressPackageStartupMessages({library(GenomicSEM); library(data.table)})
+R0 <- "/workspace/afdep_mr"; X <- file.path(R0, "manuscript_v5/analysis/c1/xfer")
+r <- readRDS(file.path(R0, "manuscript_v5/analysis/res/G2_ldsc.rds")); source(file.path(R0, "v3/novel/scripts/sub_cov.R"))
+tr <- c("cad_aragam", "pad_mvp", "hf_henry", "stroke_gs")
+s <- subcov(r, tr); saveRDS(s, file.path(X, "covstruc_cvd4.rds")); print(round(s$S, 3))
+# depression covstruc for comparison not needed (depression MAGMA uses existing gene results)
+fr <- fread(file.path(R0, "manuscript_v5/analysis/c1/g1000_eur_freq.frq")); bim <- fread(file.path(R0, "gwas/LDref_1000G_EUR_MAGMA/g1000_eur.bim"), header = FALSE)
+ref <- data.table(SNP = bim$V2, CHR = bim$V1, BP = bim$V4, MAF = fr$MAF, A1 = fr$A1, A2 = fr$A2)
+hm3 <- fread(file.path(R0, "gwas/LDSC_eur_w_ld_chr_1000G/eur_w_ld_chr/w_hm3.snplist"))
+ref <- ref[SNP %in% hm3$SNP & MAF > 0.005]; fwrite(ref, file.path(X, "ref_1000G_EUR_hm3.txt"), sep = "\t"); cat("ref rows", nrow(ref), "\n")
+src <- c(file.path(R0, "v2/ldsc_munged"), file.path(R0, "data/ldsc"), file.path(R0, "v4dl/munged"))
+for (i in tr) for (d in src) { f <- file.path(d, paste0(i, ".sumstats.gz")); if (file.exists(f)) { file.copy(f, file.path(X, paste0(i, ".sumstats.gz")), overwrite = TRUE); break } }
