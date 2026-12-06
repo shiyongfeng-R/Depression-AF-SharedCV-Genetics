@@ -2,7 +2,7 @@
 
 **Title:** The genetic correlation between depression and atrial fibrillation is largely captured by liability shared with other cardiovascular diseases.
 
-**Authors:** Yihang Song, Meijia Liu, Xin Zheng and Yongfeng Shi (corresponding author). The HERMES Consortium provided the heart-failure GWAS summary statistics used in this work and is thanked in the manuscript Acknowledgements; it is not a consortium author.
+**Authors:** Qiang Luo, Yihang Song, Meijia Liu, Xin Zheng and Yongfeng Shi (corresponding author). The HERMES Consortium provided the heart-failure GWAS summary statistics used in this work and is thanked in the manuscript Acknowledgements; it is not a consortium author.
 
 **Status: internal re-run, not independent replication.** All re-runs were done by the same team that ran the original analyses (2026-12-06, Pacific/Apia time), in clean R sessions (`Rscript --vanilla`, no cached results).
 Exactly what was re-run, and from which starting point, is listed in the table below; only the primary four-indicator genomic SEM was re-run end to end from the input GWAS files (MD5 check → munging → LDSC → SEM).

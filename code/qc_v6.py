@@ -124,9 +124,13 @@ AI = "AI tools were used only for language polishing and figure organization. Th
 chk('v6: AI statement verbatim in manuscript, absent from cover letter', AI in MM and 'AI tools' not in CL)
 # 10. HERMES: Acknowledgements only (史教授 decision, 2026-12-06)
 tp = flat(T['Manuscript_v6']).split('Abstract')[0]
-chk('v6: HERMES must not appear in manuscript author lines (title page)', 'HERMES' not in tp and 'Yihang Song' in tp and 'Yongfeng Shi' in tp)
-chk('v6: manuscript author line is Song, Liu, Zheng & Shi (Shi last, corresponding)', 'Yihang Song' in tp and 'Meijia Liu' in tp and 'Xin Zheng' in tp and '& Yongfeng Shi' in tp and 'HERMES Consortium' not in tp)
-chk('v6: SI author line has the four authors and not the Consortium', 'Yihang Song, Meijia Liu, Xin Zheng & Yongfeng Shi' in SI and 'Yongfeng Shi & HERMES' not in SI and 'Yongfeng Shi and HERMES' not in SI)
+chk('v6: HERMES must not appear in manuscript author lines (title page)', 'HERMES' not in tp and 'Qiang Luo' in tp and 'Yongfeng Shi' in tp)
+chk('v6: manuscript author order is Luo, Song, Liu, Zheng & Shi (Shi last, corresponding)', 'Qiang Luo' in tp and tp.find('Qiang Luo') < tp.find('Yihang Song') < tp.find('Meijia Liu') < tp.find('Xin Zheng') < tp.find('Yongfeng Shi') and '& Yongfeng Shi' in tp and 'HERMES Consortium' not in tp)
+chk('v6: SI author line is Luo, Song, Liu, Zheng & Shi and not the Consortium', 'Qiang Luo, Yihang Song, Meijia Liu, Xin Zheng & Yongfeng Shi' in SI and 'Yongfeng Shi & HERMES' not in SI)
+chk('v6: Qiang Luo shares affiliation 1 (Department of Cardiology) on the title page', 'Qiang Luo' in tp and 'Department of Cardiology, the Second Hospital of Jilin University' in tp)
+chk('v6: only Yongfeng Shi has an ORCID; none invented for Luo', 'ORCID: Yongfeng Shi 0000-0002-0963-4443' in tp and 'Luo' not in tp[tp.find('ORCID'):] if 'ORCID' in tp else False)
+chk('v6: Author contributions include Q.L. with the same categories as Y.H.S.', 'Q.L. and Y.H.S. curated data, performed formal analyses and wrote the original draft' in MM)
+
 ack = MM[MM.find('Acknowledgements'):MM.find('Author contributions')] if 'Acknowledgements' in MM and 'Author contributions' in MM else ''
 chk('v6: Acknowledgements contain the HERMES Consortium', 'HERMES' in ack and 'Consortium' in ack and 'GCST90728695' in ack)
 chk('v6: cover letter acknowledges HERMES as a data source, not an author', 'HERMES Consortium' in CL and 'acknowledged in the manuscript' in CL and 'banner' not in CL)
@@ -155,6 +159,14 @@ NA_ITEMS = ['antibodies','celllines','palaeontology','animals','clinical','durc'
 na_ok = all(f'<{k}>na</{k}>' in xml for k in NA_ITEMS)
 chk('v6: official XFA ticks n/a for all 10 unused materials/methods items', na_ok, 'missing: ' + ','.join(k for k in NA_ITEMS if f'<{k}>na</{k}>' not in xml))
 chk('v6: official XFA does not mark human participants n/a (Humans section is completed)', '<Humans>' in xml and 'institutional review boards' in xml and not _re.search(r'<humans?>na</humans?>', xml, _re.I))
+
+
+rd = open(B + 'repro/README.md', encoding='utf-8').read()
+chk('v6: repro README author order is Luo, Song, Liu, Zheng, Shi', 'Qiang Luo, Yihang Song, Meijia Liu, Xin Zheng and Yongfeng Shi (corresponding author)' in rd)
+import json as _json
+cr = _json.loads(open(B + 'repro/.zenodo.json', encoding='utf-8').read())['creators']
+chk('v6: .zenodo.json creators start with Luo, Qiang and only Shi has ORCID',
+    [c['name'] for c in cr] == ['Luo, Qiang','Song, Yihang','Liu, Meijia','Zheng, Xin','Shi, Yongfeng'] and cr[-1].get('orcid')=='0000-0002-0963-4443' and all('orcid' not in c for c in cr[:-1]))
 
 out = B + 'submission/QC_log_v6.txt'
 open(out, 'w').write(f"v6 automated QC ({len(log)} checks, {nfail} FAIL)\n" + '\n'.join(log) + '\n')

@@ -41,7 +41,7 @@ def fmt_ref_nature(doi):
 
 def title_page(d, cite):
     para(d, T.TITLE, cite, align='c', bold=True, indent=False, size=14); para(d, '', indent=False)
-    para(d, 'Yihang Song<sup>1</sup>, Meijia Liu<sup>2</sup>, Xin Zheng<sup>1</sup> & Yongfeng Shi<sup>1</sup>*', indent=False)
+    para(d, 'Qiang Luo<sup>1</sup>, Yihang Song<sup>1</sup>, Meijia Liu<sup>2</sup>, Xin Zheng<sup>1</sup> & Yongfeng Shi<sup>1</sup>*', indent=False)
     para(d, '<sup>1</sup>Department of Cardiology, the Second Hospital of Jilin University, Changchun, China. <sup>2</sup>Department of Ultrasound, the Second Hospital of Jilin University, Changchun, China.', indent=False)
     para(d, '*e-mail: shiyf@jlu.edu.cn', indent=False)
     para(d, 'ORCID: Yongfeng Shi 0000-0002-0963-4443', indent=False)

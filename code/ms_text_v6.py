@@ -8,6 +8,7 @@ _R6 = '/workspace/afdep_mr/manuscript_v6/analysis/'
 D1 = pd.read_csv(_R6 + 'res/D1_decomposition.csv').set_index('model')
 E3 = pd.read_csv(_R6 + 'e2e/E3_sem_compare.csv') if os.path.exists(_R6 + 'e2e/E3_sem_compare.csv') else None
 CODE_AVAIL = ("Analysis code, software versions and input checksums are available at https://github.com/shiyongfeng-R/Depression-AF-SharedCV-Genetics (MIT License; submission version = commit d45b8dc7081c5bb0472a8f3a1a6492a82f6d8f32) and will be archived at Zenodo with a DOI upon acceptance.")
+CONTRIB = ('Q.L. and Y.H.S. curated data, performed formal analyses and wrote the original draft. M.L. verified data sources and reported analyses, prepared visualizations, and reviewed and edited the manuscript. X.Z. contributed to investigation and visualization and reviewed and edited the manuscript. Y.S. conceived and designed the study, supervised the work and reviewed and edited the manuscript. All authors approved the final manuscript.')
 
 ACK = ("We thank the HERMES (Heart Failure Molecular Epidemiology for Therapeutic Targets) Consortium for providing the heart-failure GWAS summary statistics used in this study (Henry et al.; GWAS Catalog GCST90728695).[@henry] "
         "We thank the investigators and participants of the Psychiatric Genomics Consortium, iPSYCH, FinnGen, UK Biobank, CARDIoGRAMplusC4D, UKB-PPP, deCODE, Fenland, SCALLOP, GTEx and eQTLGen. "
