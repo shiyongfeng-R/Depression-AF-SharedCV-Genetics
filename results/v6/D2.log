@@ -1,0 +1,38 @@
+There were 25 warnings (use warnings() to see them)
+                    model  n_ok    fac_lo    fac_hi      res_lo      res_hi
+                   <char> <int>     <num>     <num>       <num>       <num>
+1: primary|b_free|mdd2025  1000 0.1459196 0.1866885 -0.08685648 -0.01555723
+      resrg_lo    resrg_hi share_lo share_hi     tot_lo    tot_hi
+         <num>       <num>    <num>    <num>      <num>     <num>
+1: -0.09998925 -0.01765065 1.107687   2.0654 0.07808162 0.1493453
+                  model  n_ok    fac_lo    fac_hi     res_lo     res_hi
+                 <char> <int>     <num>     <num>      <num>      <num>
+1: ukbaf|b_free|mdd2025  1000 0.1276171 0.1732816 -0.0347975 0.05968254
+      resrg_lo   resrg_hi  share_lo share_hi    tot_lo   tot_hi
+         <num>      <num>     <num>    <num>     <num>    <num>
+1: -0.03811291 0.06556369 0.7121368 1.289227 0.1120045 0.211119
+                         model  n_ok  fac_lo    fac_hi      res_lo    res_hi
+                        <char> <int>   <num>     <num>       <num>     <num>
+1: primary|afhf|b_free|mdd2025  1000 0.11434 0.1555386 -0.05598837 0.0172891
+      resrg_lo   resrg_hi  share_lo share_hi     tot_lo    tot_hi
+         <num>      <num>     <num>    <num>      <num>     <num>
+1: -0.06140954 0.01838427 0.8792513 1.705388 0.07831411 0.1511275
+                       model  n_ok     fac_lo   fac_hi       res_lo     res_hi
+                      <char> <int>      <num>    <num>        <num>      <num>
+1: ukbaf|afhf|b_free|mdd2025  1000 0.09690852 0.142605 -0.001624711 0.08933142
+       resrg_lo   resrg_hi  share_lo share_hi    tot_lo    tot_hi
+          <num>      <num>     <num>    <num>     <num>     <num>
+1: -0.001725135 0.09459624 0.5501698    1.014 0.1153563 0.2090173
+                         model  n_ok     fac_lo    fac_hi       res_lo
+                        <char> <int>      <num>     <num>        <num>
+1:      primary|b_free|mdd2025  1000 0.14591957 0.1866885 -0.086856477
+2:        ukbaf|b_free|mdd2025  1000 0.12761711 0.1732816 -0.034797500
+3: primary|afhf|b_free|mdd2025  1000 0.11434002 0.1555386 -0.055988373
+4:   ukbaf|afhf|b_free|mdd2025  1000 0.09690852 0.1426050 -0.001624711
+        res_hi     resrg_lo    resrg_hi  share_lo share_hi     tot_lo    tot_hi
+         <num>        <num>       <num>     <num>    <num>      <num>     <num>
+1: -0.01555723 -0.099989247 -0.01765065 1.1076865 2.065400 0.07808162 0.1493453
+2:  0.05968254 -0.038112914  0.06556369 0.7121368 1.289227 0.11200446 0.2111190
+3:  0.01728910 -0.061409539  0.01838427 0.8792513 1.705388 0.07831411 0.1511275
+4:  0.08933142 -0.001725135  0.09459624 0.5501698 1.014000 0.11535628 0.2090173
+DONE_D2

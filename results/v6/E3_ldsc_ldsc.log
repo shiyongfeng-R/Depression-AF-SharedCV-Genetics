@@ -1,0 +1,411 @@
+Multivariate ld-score regression of 7 traits (/workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/cad_aragam.sumstats.gz /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/pad_mvp.sumstats.gz /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/hf_henry.sumstats.gz /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/stroke_gs.sumstats.gz /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/yuan.sumstats.gz /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/ukbaf.sumstats.gz /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/mdd2025.sumstats.gz) began at: 2026-12-06 21:41:35.092318
+Reading in LD scores
+Read in summary statistics [1/7] from: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/cad_aragam.sumstats.gz
+Out of 1212192 SNPs, 1181075 remain after merging with LD-score files
+Removing 16 SNPs with Chi^2 > 613.021107484837; 1181059 remain
+Read in summary statistics [2/7] from: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/pad_mvp.sumstats.gz
+Out of 1205729 SNPs, 1177883 remain after merging with LD-score files
+Removing 14 SNPs with Chi^2 > 153.213479363083; 1177869 remain
+Read in summary statistics [3/7] from: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/hf_henry.sumstats.gz
+Out of 1181741 SNPs, 1170572 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 512.545207451436; 1170572 remain
+Read in summary statistics [4/7] from: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/stroke_gs.sumstats.gz
+Out of 1170429 SNPs, 1166188 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 278.024788884643; 1166188 remain
+Read in summary statistics [5/7] from: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/yuan.sumstats.gz
+Out of 1213993 SNPs, 1181562 remain after merging with LD-score files
+Removing 68 SNPs with Chi^2 > 667.54553611302; 1181494 remain
+Read in summary statistics [6/7] from: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/ukbaf.sumstats.gz
+Out of 1178107 SNPs, 1166298 remain after merging with LD-score files
+Removing 83 SNPs with Chi^2 > 131.539526264312; 1166215 remain
+Read in summary statistics [7/7] from: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/mdd2025.sumstats.gz
+Out of 1107032 SNPs, 1101001 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 1118.50278803493; 1101001 remain
+          
+Estimating heritability [1/28] for: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/cad_aragam.sumstats.gz
+     
+Please note that the results initially printed to the screen and log file reflect the NON-liability h2 and cov_g. However, a liability conversion is being used for trait /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/cad_aragam.sumstats.gz when creating the genetic covariance matrix used as input for Genomic SEM and liability scale results are printed at the end of the log file.
+     
+Heritability Results for trait: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/cad_aragam.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.7418
+Lambda GC: 1.4139
+Intercept: 1.0075 (0.0186)
+Ratio: 0.0101 (0.0251)
+Total Observed Scale h2: 0.0613 (0.0035)
+h2 Z: 17.7
+     
+Calculating genetic covariance [2/28] for traits: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/cad_aragam.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/pad_mvp.sumstats.gz
+1176148 SNPs remain after merging /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/cad_aragam.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/pad_mvp.sumstats.gz summary statistics
+Results for genetic covariance between: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/cad_aragam.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/pad_mvp.sumstats.gz
+Mean Z*Z: 0.3148
+Cross trait Intercept: 0.022 (0.007)
+Total Observed Scale Genetic Covariance (g_cov): 0.0483 (0.0031)
+g_cov Z: 15.4
+g_cov P-value: 1.0303e-53
+     
+Calculating genetic covariance [3/28] for traits: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/cad_aragam.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/hf_henry.sumstats.gz
+1168015 SNPs remain after merging /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/cad_aragam.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/hf_henry.sumstats.gz summary statistics
+Results for genetic covariance between: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/cad_aragam.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/hf_henry.sumstats.gz
+Mean Z*Z: 0.4673
+Cross trait Intercept: 0.1245 (0.0074)
+Total Observed Scale Genetic Covariance (g_cov): 0.0312 (0.0014)
+g_cov Z: 21.6
+g_cov P-value: 8.8329e-104
+     
+Calculating genetic covariance [4/28] for traits: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/cad_aragam.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/stroke_gs.sumstats.gz
+1163190 SNPs remain after merging /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/cad_aragam.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/stroke_gs.sumstats.gz summary statistics
+Results for genetic covariance between: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/cad_aragam.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/stroke_gs.sumstats.gz
+Mean Z*Z: 0.2283
+Cross trait Intercept: 0.0599 (0.0064)
+Total Observed Scale Genetic Covariance (g_cov): 0.0209 (0.0016)
+g_cov Z: 12.7
+g_cov P-value: 6.6516e-37
+     
+Calculating genetic covariance [5/28] for traits: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/cad_aragam.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/yuan.sumstats.gz
+1180991 SNPs remain after merging /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/cad_aragam.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/yuan.sumstats.gz summary statistics
+Results for genetic covariance between: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/cad_aragam.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/yuan.sumstats.gz
+Mean Z*Z: 0.3289
+Cross trait Intercept: 0.0513 (0.0091)
+Total Observed Scale Genetic Covariance (g_cov): 0.0235 (0.0018)
+g_cov Z: 13.1
+g_cov P-value: 4.4161e-39
+     
+Calculating genetic covariance [6/28] for traits: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/cad_aragam.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/ukbaf.sumstats.gz
+1166198 SNPs remain after merging /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/cad_aragam.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/ukbaf.sumstats.gz summary statistics
+Results for genetic covariance between: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/cad_aragam.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/ukbaf.sumstats.gz
+Mean Z*Z: 0.1964
+Cross trait Intercept: 0.0839 (0.0064)
+Total Observed Scale Genetic Covariance (g_cov): 0.0207 (0.0025)
+g_cov Z: 8.35
+g_cov P-value: 6.7182e-17
+     
+Calculating genetic covariance [7/28] for traits: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/cad_aragam.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/mdd2025.sumstats.gz
+1098769 SNPs remain after merging /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/cad_aragam.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/mdd2025.sumstats.gz summary statistics
+Results for genetic covariance between: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/cad_aragam.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/mdd2025.sumstats.gz
+Mean Z*Z: 0.2313
+Cross trait Intercept: 0.0133 (0.007)
+Total Observed Scale Genetic Covariance (g_cov): 0.014 (0.001)
+g_cov Z: 14.6
+g_cov P-value: 2.1552e-48
+          
+Estimating heritability [8/28] for: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/pad_mvp.sumstats.gz
+     
+Please note that the results initially printed to the screen and log file reflect the NON-liability h2 and cov_g. However, a liability conversion is being used for trait /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/pad_mvp.sumstats.gz when creating the genetic covariance matrix used as input for Genomic SEM and liability scale results are printed at the end of the log file.
+     
+Heritability Results for trait: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/pad_mvp.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.3895
+Lambda GC: 1.3829
+Intercept: 1.1026 (0.0086)
+Ratio: 0.2633 (0.022)
+Total Observed Scale h2: 0.0952 (0.0057)
+h2 Z: 16.6
+     
+Calculating genetic covariance [9/28] for traits: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/pad_mvp.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/hf_henry.sumstats.gz
+1165295 SNPs remain after merging /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/pad_mvp.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/hf_henry.sumstats.gz summary statistics
+Results for genetic covariance between: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/pad_mvp.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/hf_henry.sumstats.gz
+Mean Z*Z: 0.202
+Cross trait Intercept: 0.0099 (0.0067)
+Total Observed Scale Genetic Covariance (g_cov): 0.0349 (0.0023)
+g_cov Z: 15
+g_cov P-value: 8.2333e-51
+     
+Calculating genetic covariance [10/28] for traits: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/pad_mvp.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/stroke_gs.sumstats.gz
+1161350 SNPs remain after merging /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/pad_mvp.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/stroke_gs.sumstats.gz summary statistics
+Results for genetic covariance between: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/pad_mvp.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/stroke_gs.sumstats.gz
+Mean Z*Z: 0.1089
+Cross trait Intercept: 0.0134 (0.0058)
+Total Observed Scale Genetic Covariance (g_cov): 0.0241 (0.0027)
+g_cov Z: 8.92
+g_cov P-value: 4.4883e-19
+     
+Calculating genetic covariance [11/28] for traits: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/pad_mvp.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/yuan.sumstats.gz
+1176093 SNPs remain after merging /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/pad_mvp.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/yuan.sumstats.gz summary statistics
+Results for genetic covariance between: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/pad_mvp.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/yuan.sumstats.gz
+Mean Z*Z: 0.2587
+Cross trait Intercept: 0.1049 (0.0074)
+Total Observed Scale Genetic Covariance (g_cov): 0.0258 (0.0026)
+g_cov Z: 9.83
+g_cov P-value: 8.5642e-23
+     
+Calculating genetic covariance [12/28] for traits: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/pad_mvp.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/ukbaf.sumstats.gz
+1161884 SNPs remain after merging /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/pad_mvp.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/ukbaf.sumstats.gz summary statistics
+Results for genetic covariance between: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/pad_mvp.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/ukbaf.sumstats.gz
+Mean Z*Z: 0.084
+Cross trait Intercept: 0.0127 (0.0061)
+Total Observed Scale Genetic Covariance (g_cov): 0.027 (0.0038)
+g_cov Z: 7.14
+g_cov P-value: 9.6242e-13
+     
+Calculating genetic covariance [13/28] for traits: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/pad_mvp.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/mdd2025.sumstats.gz
+1097347 SNPs remain after merging /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/pad_mvp.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/mdd2025.sumstats.gz summary statistics
+Results for genetic covariance between: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/pad_mvp.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/mdd2025.sumstats.gz
+Mean Z*Z: 0.2028
+Cross trait Intercept: 0.0557 (0.0057)
+Total Observed Scale Genetic Covariance (g_cov): 0.0179 (0.0015)
+g_cov Z: 11.6
+g_cov P-value: 3.3221e-31
+          
+Estimating heritability [14/28] for: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/hf_henry.sumstats.gz
+     
+Please note that the results initially printed to the screen and log file reflect the NON-liability h2 and cov_g. However, a liability conversion is being used for trait /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/hf_henry.sumstats.gz when creating the genetic covariance matrix used as input for Genomic SEM and liability scale results are printed at the end of the log file.
+     
+Heritability Results for trait: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/hf_henry.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.3943
+Lambda GC: 1.3042
+Intercept: 1.0152 (0.0093)
+Ratio: 0.0385 (0.0237)
+Total Observed Scale h2: 0.0373 (0.0018)
+h2 Z: 20.6
+     
+Calculating genetic covariance [15/28] for traits: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/hf_henry.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/stroke_gs.sumstats.gz
+1155196 SNPs remain after merging /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/hf_henry.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/stroke_gs.sumstats.gz summary statistics
+Results for genetic covariance between: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/hf_henry.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/stroke_gs.sumstats.gz
+Mean Z*Z: 0.1838
+Cross trait Intercept: 0.0548 (0.0058)
+Total Observed Scale Genetic Covariance (g_cov): 0.0173 (0.0013)
+g_cov Z: 12.9
+g_cov P-value: 4.8394e-38
+     
+Calculating genetic covariance [16/28] for traits: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/hf_henry.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/yuan.sumstats.gz
+1167973 SNPs remain after merging /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/hf_henry.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/yuan.sumstats.gz summary statistics
+Results for genetic covariance between: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/hf_henry.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/yuan.sumstats.gz
+Mean Z*Z: 0.5437
+Cross trait Intercept: 0.1256 (0.0108)
+Total Observed Scale Genetic Covariance (g_cov): 0.0376 (0.002)
+g_cov Z: 18.9
+g_cov P-value: 6.845e-80
+     
+Calculating genetic covariance [17/28] for traits: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/hf_henry.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/ukbaf.sumstats.gz
+1154422 SNPs remain after merging /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/hf_henry.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/ukbaf.sumstats.gz summary statistics
+Results for genetic covariance between: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/hf_henry.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/ukbaf.sumstats.gz
+Mean Z*Z: 0.305
+Cross trait Intercept: 0.1048 (0.0073)
+Total Observed Scale Genetic Covariance (g_cov): 0.0394 (0.0027)
+g_cov Z: 14.4
+g_cov P-value: 3.6052e-47
+     
+Calculating genetic covariance [18/28] for traits: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/hf_henry.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/mdd2025.sumstats.gz
+1092036 SNPs remain after merging /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/hf_henry.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/mdd2025.sumstats.gz summary statistics
+Results for genetic covariance between: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/hf_henry.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/mdd2025.sumstats.gz
+Mean Z*Z: 0.1959
+Cross trait Intercept: 0.0284 (0.0064)
+Total Observed Scale Genetic Covariance (g_cov): 0.0112 (9e-04)
+g_cov Z: 12.7
+g_cov P-value: 3.9986e-37
+          
+Estimating heritability [19/28] for: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/stroke_gs.sumstats.gz
+     
+Please note that the results initially printed to the screen and log file reflect the NON-liability h2 and cov_g. However, a liability conversion is being used for trait /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/stroke_gs.sumstats.gz when creating the genetic covariance matrix used as input for Genomic SEM and liability scale results are printed at the end of the log file.
+     
+Heritability Results for trait: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/stroke_gs.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.227
+Lambda GC: 1.1855
+Intercept: 1.0724 (0.0072)
+Ratio: 0.319 (0.0318)
+Total Observed Scale h2: 0.0282 (0.0023)
+h2 Z: 12.2
+     
+Calculating genetic covariance [20/28] for traits: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/stroke_gs.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/yuan.sumstats.gz
+1163572 SNPs remain after merging /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/stroke_gs.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/yuan.sumstats.gz summary statistics
+Results for genetic covariance between: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/stroke_gs.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/yuan.sumstats.gz
+Mean Z*Z: 0.2956
+Cross trait Intercept: 0.0842 (0.01)
+Total Observed Scale Genetic Covariance (g_cov): 0.0254 (0.0019)
+g_cov Z: 13.1
+g_cov P-value: 4.7516e-39
+     
+Calculating genetic covariance [21/28] for traits: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/stroke_gs.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/ukbaf.sumstats.gz
+1151547 SNPs remain after merging /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/stroke_gs.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/ukbaf.sumstats.gz summary statistics
+Results for genetic covariance between: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/stroke_gs.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/ukbaf.sumstats.gz
+Mean Z*Z: 0.1193
+Cross trait Intercept: 0.0253 (0.0063)
+Total Observed Scale Genetic Covariance (g_cov): 0.025 (0.0028)
+g_cov Z: 8.81
+g_cov P-value: 1.2586e-18
+     
+Calculating genetic covariance [22/28] for traits: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/stroke_gs.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/mdd2025.sumstats.gz
+1099662 SNPs remain after merging /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/stroke_gs.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/mdd2025.sumstats.gz summary statistics
+Results for genetic covariance between: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/stroke_gs.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/mdd2025.sumstats.gz
+Mean Z*Z: 0.1059
+Cross trait Intercept: 0.034 (0.006)
+Total Observed Scale Genetic Covariance (g_cov): 0.007 (0.001)
+g_cov Z: 6.85
+g_cov P-value: 7.346e-12
+          
+Estimating heritability [23/28] for: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/yuan.sumstats.gz
+     
+Please note that the results initially printed to the screen and log file reflect the NON-liability h2 and cov_g. However, a liability conversion is being used for trait /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/yuan.sumstats.gz when creating the genetic covariance matrix used as input for Genomic SEM and liability scale results are printed at the end of the log file.
+     
+Heritability Results for trait: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/yuan.sumstats.gz
+Mean Chi^2 across remaining SNPs: 2.7904
+Lambda GC: 1.9387
+Intercept: 1.2986 (0.0419)
+Ratio: 0.1668 (0.0234)
+Total Observed Scale h2: 0.1177 (0.0075)
+h2 Z: 15.8
+     
+Calculating genetic covariance [24/28] for traits: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/yuan.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/ukbaf.sumstats.gz
+1166214 SNPs remain after merging /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/yuan.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/ukbaf.sumstats.gz summary statistics
+Results for genetic covariance between: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/yuan.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/ukbaf.sumstats.gz
+Mean Z*Z: 0.7491
+Cross trait Intercept: 0.037 (0.0209)
+Total Observed Scale Genetic Covariance (g_cov): 0.1228 (0.0082)
+g_cov Z: 15
+g_cov P-value: 3.7827e-51
+     
+Calculating genetic covariance [25/28] for traits: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/yuan.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/mdd2025.sumstats.gz
+1098718 SNPs remain after merging /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/yuan.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/mdd2025.sumstats.gz summary statistics
+Results for genetic covariance between: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/yuan.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/mdd2025.sumstats.gz
+Mean Z*Z: 0.1901
+Cross trait Intercept: 0.0482 (0.0084)
+Total Observed Scale Genetic Covariance (g_cov): 0.0082 (0.0013)
+g_cov Z: 6.49
+g_cov P-value: 8.84e-11
+          
+Estimating heritability [26/28] for: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/ukbaf.sumstats.gz
+     
+Please note that the results initially printed to the screen and log file reflect the NON-liability h2 and cov_g. However, a liability conversion is being used for trait /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/ukbaf.sumstats.gz when creating the genetic covariance matrix used as input for Genomic SEM and liability scale results are printed at the end of the log file.
+     
+Heritability Results for trait: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/ukbaf.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.3761
+Lambda GC: 1.2274
+Intercept: 1.0319 (0.0135)
+Ratio: 0.0849 (0.0358)
+Total Observed Scale h2: 0.1319 (0.0107)
+h2 Z: 12.4
+     
+Calculating genetic covariance [27/28] for traits: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/ukbaf.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/mdd2025.sumstats.gz
+1090486 SNPs remain after merging /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/ukbaf.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/mdd2025.sumstats.gz summary statistics
+Results for genetic covariance between: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/ukbaf.sumstats.gz and /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/mdd2025.sumstats.gz
+Mean Z*Z: 0.1023
+Cross trait Intercept: 0.0089 (0.0063)
+Total Observed Scale Genetic Covariance (g_cov): 0.0122 (0.0019)
+g_cov Z: 6.57
+g_cov P-value: 4.9558e-11
+          
+Estimating heritability [28/28] for: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/mdd2025.sumstats.gz
+     
+Please note that the results initially printed to the screen and log file reflect the NON-liability h2 and cov_g. However, a liability conversion is being used for trait /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/mdd2025.sumstats.gz when creating the genetic covariance matrix used as input for Genomic SEM and liability scale results are printed at the end of the log file.
+     
+Heritability Results for trait: /workspace/afdep_mr/manuscript_v6/analysis/e2e/munged/mdd2025.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.9853
+Lambda GC: 1.7255
+Intercept: 1.0396 (0.0128)
+Ratio: 0.0402 (0.013)
+Total Observed Scale h2: 0.0438 (0.0015)
+h2 Z: 29.7
+     
+      
+Liability Scale Results
+     
+Liability scale results for: cad_aragam
+Total Liability Scale h2: 0.055 (0.0031)
+Total Liability Scale Genetic Covariance between cad_aragam and pad_mvp: 0.0421 (0.0027)
+     
+Total Liability Scale Genetic Covariance between cad_aragam and hf_henry: 0.0239 (0.0011)
+     
+Total Liability Scale Genetic Covariance between cad_aragam and stroke_gs: 0.0169 (0.0013)
+     
+Total Liability Scale Genetic Covariance between cad_aragam and yuan: 0.018 (0.0014)
+     
+Total Liability Scale Genetic Covariance between cad_aragam and ukbaf: 0.0159 (0.0019)
+     
+Total Liability Scale Genetic Covariance between cad_aragam and mdd2025: 0.0145 (0.001)
+     
+     
+Liability scale results for: pad_mvp
+Total Liability Scale h2: 0.0807 (0.0049)
+Total Liability Scale Genetic Covariance between pad_mvp and hf_henry: 0.0261 (0.0017)
+     
+Total Liability Scale Genetic Covariance between pad_mvp and stroke_gs: 0.019 (0.0021)
+     
+Total Liability Scale Genetic Covariance between pad_mvp and yuan: 0.0192 (0.002)
+     
+Total Liability Scale Genetic Covariance between pad_mvp and ukbaf: 0.0201 (0.0028)
+     
+Total Liability Scale Genetic Covariance between pad_mvp and mdd2025: 0.0181 (0.0016)
+     
+     
+Liability scale results for: hf_henry
+Total Liability Scale h2: 0.0245 (0.0012)
+Total Liability Scale Genetic Covariance between hf_henry and stroke_gs: 0.012 (9e-04)
+     
+Total Liability Scale Genetic Covariance between hf_henry and yuan: 0.0246 (0.0013)
+     
+Total Liability Scale Genetic Covariance between hf_henry and ukbaf: 0.0258 (0.0018)
+     
+Total Liability Scale Genetic Covariance between hf_henry and mdd2025: 0.0099 (8e-04)
+     
+     
+Liability scale results for: stroke_gs
+Total Liability Scale h2: 0.0207 (0.0017)
+Total Liability Scale Genetic Covariance between stroke_gs and yuan: 0.0176 (0.0013)
+     
+Total Liability Scale Genetic Covariance between stroke_gs and ukbaf: 0.0173 (0.002)
+     
+Total Liability Scale Genetic Covariance between stroke_gs and mdd2025: 0.0065 (0.001)
+     
+     
+Liability scale results for: yuan
+Total Liability Scale h2: 0.0771 (0.0049)
+Total Liability Scale Genetic Covariance between yuan and ukbaf: 0.0805 (0.0054)
+     
+Total Liability Scale Genetic Covariance between yuan and mdd2025: 0.0073 (0.0011)
+     
+     
+Liability scale results for: ukbaf
+Total Liability Scale h2: 0.0865 (0.007)
+Total Liability Scale Genetic Covariance between ukbaf and mdd2025: 0.0108 (0.0016)
+     
+     
+Liability scale results for: mdd2025
+Total Liability Scale h2: 0.0524 (0.0018)
+     
+      
+Genetic Correlation Results
+Genetic Correlation between cad_aragam and pad_mvp: 0.632 (0.041)
+     
+Genetic Correlation between cad_aragam and hf_henry: 0.6511 (0.0301)
+     
+Genetic Correlation between cad_aragam and stroke_gs: 0.5018 (0.0395)
+     
+Genetic Correlation between cad_aragam and yuan: 0.2768 (0.0212)
+     
+Genetic Correlation between cad_aragam and ukbaf: 0.2307 (0.0276)
+     
+Genetic Correlation between cad_aragam and mdd2025: 0.2693 (0.0184)
+     
+Genetic Correlation between pad_mvp and hf_henry: 0.586 (0.0391)
+     
+Genetic Correlation between pad_mvp and stroke_gs: 0.4654 (0.0521)
+     
+Genetic Correlation between pad_mvp and yuan: 0.2434 (0.0248)
+     
+Genetic Correlation between pad_mvp and ukbaf: 0.2409 (0.0338)
+     
+Genetic Correlation between pad_mvp and mdd2025: 0.2778 (0.0239)
+     
+Genetic Correlation between hf_henry and stroke_gs: 0.5318 (0.0412)
+     
+Genetic Correlation between hf_henry and yuan: 0.5666 (0.0299)
+     
+Genetic Correlation between hf_henry and ukbaf: 0.5614 (0.0389)
+     
+Genetic Correlation between hf_henry and mdd2025: 0.2769 (0.0218)
+     
+Genetic Correlation between stroke_gs and yuan: 0.4409 (0.0337)
+     
+Genetic Correlation between stroke_gs and ukbaf: 0.4104 (0.0466)
+     
+Genetic Correlation between stroke_gs and mdd2025: 0.1979 (0.0289)
+     
+Genetic Correlation between yuan and ukbaf: 0.9858 (0.0655)
+     
+Genetic Correlation between yuan and mdd2025: 0.1145 (0.0177)
+     
+Genetic Correlation between ukbaf and mdd2025: 0.161 (0.0245)
+     
+     
+LDSC finished running at 2026-12-06 21:42:43.216906
+Running LDSC for all files took 1 minutes and 8 seconds
+     

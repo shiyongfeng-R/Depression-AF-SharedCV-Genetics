@@ -1,0 +1,21 @@
+{
+  "title": "The genetic correlation between depression and atrial fibrillation is largely captured by liability shared with other cardiovascular diseases — analysis code",
+  "creators": [
+    {
+      "name": "Song, Yihang"
+    },
+    {
+      "name": "Liu, Meijia"
+    },
+    {
+      "name": "Zheng, Xin"
+    },
+    {
+      "name": "Shi, Yongfeng",
+      "orcid": "0000-0002-0963-4443"
+    }
+  ],
+  "license": "MIT",
+  "upload_type": "software",
+  "description": "Analysis code, software versions and input checksums accompanying the manuscript on the genetic correlation between depression and atrial fibrillation and its decomposition through shared cardiovascular liability. Public GWAS summary statistics only; no individual-level data."
+}

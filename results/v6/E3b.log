@@ -1,0 +1,121 @@
+There were 25 warnings (use warnings() to see them)
+[1] "Running primary model"
+[1] "Calculating Standardized Results"
+[1] "Calculating SRMR"
+elapsed 
+   0.61 
+[1] "Running primary model"
+[1] "Calculating Standardized Results"
+[1] "Calculating SRMR"
+elapsed 
+  0.371 
+[1] "Running primary model"
+[1] "Calculating Standardized Results"
+[1] "Calculating SRMR"
+elapsed 
+  0.303 
+[1] "Running primary model"
+[1] "Calculating Standardized Results"
+[1] "Calculating SRMR"
+elapsed 
+  0.323 
+        trait     h2_new     h2_pub max_abs_d_rg
+       <char>      <num>      <num>        <num>
+1: cad_aragam 0.05497713 0.05497714 0.0002223940
+2:    pad_mvp 0.08074833 0.08074833 0.0002280269
+3:   hf_henry 0.02447751 0.02447751 0.0009657607
+4:  stroke_gs 0.02065254 0.02065254 0.0005492660
+5:       yuan 0.07714959 0.07690864 0.0015799378
+6:      ukbaf 0.08645543 0.08645578 0.0015799378
+7:    mdd2025 0.05239566 0.05239570 0.0002090060
+Key: <model>
+                         model     chisq    df       CFI       SRMR     rg_DF
+                        <char>     <num> <num>     <num>      <num>     <num>
+1: primary|afhf|b_free|mdd2025  65.63518     7 0.9772142 0.04457769 0.3435685
+2:      primary|b_free|mdd2025 168.69013     8 0.9375554 0.05936287 0.3441050
+3:   ukbaf|afhf|b_free|mdd2025  28.81944     7 0.9911796 0.04384073 0.3426739
+4:        ukbaf|b_free|mdd2025 110.04855     8 0.9587472 0.06071231 0.3438689
+     rg_DF_se AF_loading AF_loading_se    resid_rg     resid_lo    resid_hi
+        <num>      <num>         <num>       <num>        <num>       <num>
+1: 0.01741659  0.3914562    0.02108896 -0.02169159 -0.060834460  0.01745127
+2: 0.01751637  0.4773643    0.01989627 -0.05659665 -0.096657607 -0.01653569
+3: 0.01735768  0.3442280    0.02851302  0.04588611 -0.003703795  0.09547601
+4: 0.01744734  0.4361255    0.02712594  0.01230150 -0.039066199  0.06366921
+         tot       fac         res    obs_rg  var_expl chisq_pub   CFI_pub
+       <num>     <num>       <num>     <num>     <num>     <num>     <num>
+1: 0.1145316 0.1344920 -0.01996036 0.1145316 0.1532380  64.30305 0.9784527
+2: 0.1145317 0.1642632 -0.04973153 0.1145316 0.2278767 168.35692 0.9397020
+3: 0.1610397 0.1179580  0.04308178 0.1610399 0.1184929  28.81948 0.9911795
+4: 0.1610397 0.1499702  0.01106959 0.1610399 0.1902054 110.04853 0.9587472
+   rg_DF_pub resid_rg_pub resid_lo_pub resid_hi_pub       d_rg_DF       d_resid
+       <num>        <num>        <num>        <num>         <num>         <num>
+1: 0.3435772  -0.02163132 -0.060576791   0.01731414 -8.779341e-06 -6.026913e-05
+2: 0.3440782  -0.05672574 -0.096562941  -0.01688854  2.685300e-05  1.290936e-04
+3: 0.3426739   0.04588611 -0.003703769   0.09547599 -2.285450e-12  8.401467e-12
+4: 0.3438689   0.01230150 -0.039064746   0.06366775 -1.274758e-12  2.462274e-11
+           d_CFI       d_chisq   tot_pub   fac_pub     res_pub         d_tot
+           <num>         <num>     <num>     <num>       <num>         <num>
+1: -1.238490e-03  1.332136e+00 0.1147409 0.1346418 -0.01990089 -2.092735e-04
+2: -2.146627e-03  3.332177e-01 0.1147407 0.1645581 -0.04981745 -2.089673e-04
+3:  1.438181e-08 -3.557682e-05 0.1610398 0.1179580  0.04308180 -4.848052e-08
+4: -8.674250e-09  2.145781e-05 0.1610400 0.1499701  0.01106991 -2.954411e-07
+           d_fac         d_res      absdiff
+           <num>         <num>        <num>
+1: -1.497941e-04 -5.947940e-05 1.238490e-03
+2: -2.948936e-04  8.592632e-05 2.146627e-03
+3: -3.140716e-08 -1.707337e-08 4.848052e-08
+4:  2.031838e-08 -3.157595e-07 3.157595e-07
+Key: <model>
+                         model     rg_DF rg_DF_pub    resid_rg resid_rg_pub
+                        <char>     <num>     <num>       <num>        <num>
+1: primary|afhf|b_free|mdd2025 0.3435685 0.3435772 -0.02169159  -0.02163132
+2:      primary|b_free|mdd2025 0.3441050 0.3440782 -0.05659665  -0.05672574
+3:   ukbaf|afhf|b_free|mdd2025 0.3426739 0.3426739  0.04588611   0.04588611
+4:        ukbaf|b_free|mdd2025 0.3438689 0.3438689  0.01230150   0.01230150
+         tot       fac         res      absdiff
+       <num>     <num>       <num>        <num>
+1: 0.1145316 0.1344920 -0.01996036 1.238490e-03
+2: 0.1145317 0.1642632 -0.04973153 2.146627e-03
+3: 0.1610397 0.1179580  0.04308178 4.848052e-08
+4: 0.1610397 0.1499702  0.01106959 3.157595e-07
+ELAPSED_MIN 0 
+R version 4.5.0 (2025-04-11)
+Platform: x86_64-pc-linux-gnu
+Running under: Debian GNU/Linux 13 (trixie)
+
+Matrix products: default
+BLAS:   /usr/lib/x86_64-linux-gnu/blas/libblas.so.3.12.1 
+LAPACK: /usr/lib/x86_64-linux-gnu/lapack/liblapack.so.3.12.1;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Pacific/Apia
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] data.table_1.17.0 GenomicSEM_0.0.5 
+
+loaded via a namespace (and not attached):
+ [1] Matrix_1.7-3            dplyr_1.1.4             compiler_4.5.0         
+ [4] gtools_3.9.5            tidyselect_1.2.1        Rcpp_1.0.14            
+ [7] stringr_1.5.1           parallel_4.5.0          lattice_0.22-7         
+[10] pbivnorm_0.6.0          readr_2.1.5             R6_2.6.1               
+[13] plyr_1.8.9              generics_0.1.3          iterators_1.0.14       
+[16] tibble_3.2.1            pillar_1.10.1           tzdb_0.5.0             
+[19] R.utils_2.13.0          rlang_1.1.5             splitstackshape_1.4.8.1
+[22] stringi_1.8.4           quadprog_1.5-8          doParallel_1.0.17      
+[25] cli_3.6.4               magrittr_2.0.3          class_7.3-23           
+[28] foreach_1.5.2           grid_4.5.0              gdata_3.0.1            
+[31] hms_1.1.3               lifecycle_1.0.4         mgsub_2.0.0            
+[34] lavaan_0.6-19           R.oo_1.27.0             R.methodsS3_1.8.2      
+[37] vctrs_0.6.5             mnormt_2.1.1            proxy_0.4-27           
+[40] glue_1.8.0              codetools_0.2-20        stats4_4.5.0           
+[43] e1071_1.7-16            tools_4.5.0             pkgconfig_2.0.3        
+DONE_E3b
